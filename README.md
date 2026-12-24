@@ -64,3 +64,7 @@ Scripts/build-app.sh        build + bundle + firma ad-hoc + instalación
 ```
 
 Ver `AGENTS.md` para las decisiones no obvias antes de tocar nada.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
