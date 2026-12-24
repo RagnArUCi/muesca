@@ -1,0 +1,6 @@
+build/
+.build/
+*.iconset
+.DS_Store
+# Notas locales de la máquina de desarrollo (el repo es público)
+CONTEXTO.md

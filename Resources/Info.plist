@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>es</string>
+	<key>CFBundleExecutable</key><string>Muesca</string>
+	<key>CFBundleIdentifier</key><string>com.ragnaruci.muesca</string>
+	<key>CFBundleName</key><string>Muesca</string>
+	<key>CFBundleDisplayName</key><string>Muesca</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>LSMinimumSystemVersion</key><string>15.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSAppleEventsUsageDescription</key><string>Muesca pregunta al navegador qué vídeo de YouTube estás viendo para abrirlo en el mini reproductor.</string>
+	<key>NSCameraUsageDescription</key><string>Muesca usa la cámara solo para el espejo del notch. No se graba ni se envía nada.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key><string>Muesca muestra tus eventos de hoy y mañana en el notch.</string>
+	<key>NSRemindersFullAccessUsageDescription</key><string>Muesca muestra tus recordatorios pendientes en el notch.</string>
+	<key>CFBundleURLTypes</key>
+	<array><dict>
+		<key>CFBundleURLName</key><string>com.ragnaruci.muesca</string>
+		<key>CFBundleURLSchemes</key><array><string>muesca</string></array>
+	</dict></array>
+</dict>
+</plist>
